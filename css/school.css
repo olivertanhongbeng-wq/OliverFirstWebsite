@@ -1,0 +1,13 @@
+.profile p{
+    background-color: purple;
+    color: white;
+}
+
+dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #fffaff;
+    color: #000080;
+    padding: 5px;
+    box-shadow: 5px 5px 10px black;
+}

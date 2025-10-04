@@ -1,0 +1,89 @@
+ h1{
+    color: skyblue;
+    background-color: darkblue;
+    font-size: 5vw;
+    font-family: 'Segoe UI',Tahoma, sans-serif;
+    text-align: center;
+}
+ol{
+    background-color: royalblue;
+}
+li{
+    background-color:cornflowerblue;
+}
+.navbar{
+    background-color: cornflowerblue;
+    border-style: solid;
+    border-color: black;
+    border-collapse: collapse;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+.navbar th{
+    border-style: solid;
+    padding:5px;
+}
+
+body{
+    background-image: url(../img/blue.png);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+header {
+    background-color: #000080;
+    color: #fffaff;
+    text-align: center;
+    font-size: 50px;
+    border: 3px solid #fffaff;
+}
+
+footer{
+    background-color:#000080;
+    color: #fffaff;
+    font-size: 12px;
+    border: 3px solid #fffaff;
+    padding-left: 5px;
+}
+
+.profile{
+    
+    text-align: center;
+}
+
+.even-row{
+    background-color: #5764A5;
+}
+
+.navbar{
+    background-color: #fffaff;
+    border: solid  #000080;
+    font-size: 20px;
+    position: sticky;
+    top: 0px;
+}
+
+.dropdown{
+    display: inline-block;
+}
+
+.dropdown:hover  .dropdown-content{
+    display: block;
+}
+
+dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #fffaff;
+    color: #000080;
+    padding: 5px;
+    box-shadow: 5px 5px 10px black;
+}
+
+.active{
+    background-color: crimson;
+}
+
+a{
+    color: darkblue;
+    text-decoration: none;
+}
